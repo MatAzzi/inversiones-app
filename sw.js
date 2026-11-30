@@ -1,5 +1,5 @@
-const CACHE = 'inversiones-mwcvis1f'
-const ARCHIVOS = ["./","manifest.webmanifest","pwa/apple-touch-icon.png","pwa/icon-192.png","pwa/icon-512.png","assets/index-CzodQ3wE.css","assets/index-B9qb_anP.js","assets/jspdf.es.min-CfQQRMex.js","assets/jspdf.plugin.autotable-81Htps2Y.js","assets/html2canvas.esm-CBrSDip1.js","assets/purify.es-BaNf_EpD.js","assets/index.es-D4d4_M2Z.js"]
+const CACHE = 'inversiones-mx3ngo34'
+const ARCHIVOS = ["./","manifest.webmanifest","pwa/apple-touch-icon.png","pwa/icon-192.png","pwa/icon-512.png","assets/index-DMvXtPfW.css","assets/index-CgWdPahE.js","assets/jspdf.es.min-CWQFojg5.js","assets/jspdf.plugin.autotable-81Htps2Y.js","assets/html2canvas.esm-CBrSDip1.js","assets/purify.es-BaNf_EpD.js","assets/index.es-CaC3yztt.js"]
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()))
